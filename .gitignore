@@ -1,0 +1,12 @@
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+myenv/
+
+# Models
+mnist_model.keras
+mnist_model_aug.keras
